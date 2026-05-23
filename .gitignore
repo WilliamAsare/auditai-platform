@@ -1,0 +1,11 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+.claude/
+.cursor/
+
+# Nothing else: this repo is docs + images only, no build artifacts.
