@@ -38,7 +38,7 @@ control-coverage rollups. (Seeded demo engagement.)*
 
 ## Why it's interesting
 
-It was built by an IT auditor (CISA/CISM) who also engineers, so the
+It was built by a Tech auditor and cybersecurity expect who also engineers, so the
 governance model and the codebase are designed together rather than
 bolted on. The hard parts aren't the CRUD; they're the controls that make
 the platform's own evidence trustworthy to a tier-one financial-institution
